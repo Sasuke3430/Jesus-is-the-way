@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Find Hope in Jesus</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f2f2f2;
+      margin: 0;
+      padding: 0;
+      text-align: center;
+    }
+    header {
+      background: #4CAF50;
+      color: white;
+      padding: 30px 20px;
+    }
+    header h1 {
+      margin: 0;
+    }
+    .container {
+      max-width: 700px;
+      margin: 20px auto;
+      padding: 20px;
+      background: white;
+      border-radius: 10px;
+    }
+    button {
+      background: #4CAF50;
+      color: white;
+      border: none;
+      padding: 15px 25px;
+      margin: 10px;
+      border-radius: 5px;
+      font-size: 16px;
+      cursor: pointer;
+    }
+    button:hover {
+      background: #45a049;
+    }
+    .verse, .prayer {
+      margin: 20px 0;
+      font-size: 18px;
+    }
+    footer {
+      margin-top: 20px;
+      padding: 20px;
+      background: #ddd;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Find Hope in Jesus</h1>
+  <p>Feeling down? You are not alone. Let God bring you peace today.</p>
+</header>
+
+<div class="container">
+  <h2>Daily Encouragement</h2>
+  <div class="verse" id="verse">
+    Click the button to see a Bible verse.
+  </div>
+  <button onclick="showVerse()">Show Verse</button>
+
+  <h2>Pray Now</h2>
+  <div class="prayer" id="prayer">
+    Click the button to see a prayer for your struggles.
+  </div>
+  <button onclick="showPrayer()">Show Prayer</button>
+
+  <!-- Space for future ads -->
+  <div id="ads" style="margin:20px; background:#eee; padding:20px; border-radius:5px;">
+    <!-- Ads can go here later -->
+    Your ad will appear here
+  </div>
+</div>
+
+<footer>
+  <p>&copy; 2026 Find Hope in Jesus. All rights reserved.</p>
+</footer>
+
+<script>
+  const verses = [
+    "Romans 5:1 – Therefore being justified by faith, we have peace with God through our Lord Jesus Christ.",
+    "1 Peter 5:7 – Casting all your care upon Him; for He cares for you.",
+    "John 10:11 – I am the good shepherd: the good shepherd giveth his life for the sheep.",
+    "Proverbs 3:5 – Trust in the Lord with all your heart and lean not unto your own understanding."
+  ];
+
+  const prayers = [
+    "Lord, help me find peace and strength today. Guide me in my struggles and let me feel Your love.",
+    "Father, forgive me for my doubts and fears. Help me trust You fully and follow Your path.",
+    "Jesus, please be with those who feel lost and lonely. Comfort them and give them hope.",
+    "God, thank You for Your endless love. Help me share Your light with others."
+  ];
+
+  function showVerse() {
+    const verse = verses[Math.floor(Math.random() * verses.length)];
+    document.getElementById('verse').innerText = verse;
+  }
+
+  function showPrayer() {
+    const prayer = prayers[Math.floor(Math.random() * prayers.length)];
+    document.getElementById('prayer').innerText = prayer;
+  }
+</script>
+
+</body>
+</html>
